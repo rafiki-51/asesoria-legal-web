@@ -1,0 +1,31 @@
+﻿@{
+    ViewBag.Title = "Clientes";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="centrarElementos">
+    <h2>Algunos de nuestros clientes son:</h2>
+    @*<p>Algunos de nuestros clientes son:</p>*@
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; margin-top: 30px;">
+        <div>
+            <img src="~/Content/img/aeropuertos-internacionales.jpg" alt="Aeropuertos Internacionales El Globo" />
+            <p><em>Aeropuertos Internacionales El Globo</em></p>
+        </div>
+
+        <div>
+            <img src="~/Content/img/bolsa-empresarial.jpg" alt="Bolsa Empresarial del Norte" />
+            <p><em>Bolsa Empresarial del Norte</em></p>
+        </div>
+
+        <div>
+            <img src="~/Content/img/corporacion-edificando.jpg" alt="Corporación Edificando Sonrisas" />
+            <p><em>Corporación Edificando Sonrisas</em></p>
+        </div>
+
+        <div>
+            <img src="~/Content/img/laboratorios-informaticos.jpg" alt="Laboratorios Informáticos del Este" />
+            <p><em>Laboratorios Informáticos del Este</em></p>
+        </div>
+    </div>
+</div>
